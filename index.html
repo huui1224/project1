@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>학생 출석부</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>학생 출석부</h1>
+    <div class="input-group">
+      <input type="text" id="name" placeholder="이름">
+      <input type="text" id="number" placeholder="학번">
+      <input type="number" id="grade" placeholder="학년" min="1" max="6">
+      <button id="add">등록</button>
+    </div>
+    <div class="search-group">
+      <input type="text" id="searchInput" placeholder="이름 또는 학번 검색">
+    </div>
+    <ul id="student-list"></ul>
+    <div class="stats">
+      <span>출석: <span id="stat-present">0</span></span>
+      <span>지각: <span id="stat-late">0</span></span>
+      <span>결석: <span id="stat-absent">0</span></span>
+      <span>전체: <span id="stat-total">0</span></span>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
